@@ -50,7 +50,7 @@ function App() {
 
   return (
     <main>
-      <h1>Rapor sekolah</h1>
+      <h1>Sistem Konversi Nilai</h1>
       <h2>Data siswa</h2>
       <div className="grid">
         {FIELD.map(([k, label]) => (
@@ -105,7 +105,7 @@ function App() {
       </div>
       {pesan && <p className="error" role="alert">{pesan}</p>}
       <button onClick={cetak}>Unduh PDF</button>{' '}
-      <button className="kedua" onClick={() => { setSiswa(KOSONG); setMapel([]); setPesan('') }}>Siswa baru</button>
+      <button className="kedua" onClick={() => { setSiswa(KOSONG); setMapel([]); setPesan('') }}>Reset</button>
     </main>
   )
 }
