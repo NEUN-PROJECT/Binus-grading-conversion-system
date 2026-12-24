@@ -72,11 +72,7 @@ function App() {
           {tersedia.map((m, i) => <option key={kunci(m)} value={i}>{m.id} ({m.en})</option>)}
         </select>
       </label>
-      <div className="grid">
-        <label>Mapel baru (Indonesia)<input value={baru.id} onChange={e => setBaru({ ...baru, id: e.target.value })} /></label>
-        <label>Mapel baru (Inggris)<input value={baru.en} onChange={e => setBaru({ ...baru, en: e.target.value })} /></label>
-      </div>
-      <button className="kedua" onClick={tambah}>Tambah mata pelajaran</button>
+
 
       {mapel.length > 0 && (
         <div className="geser">
