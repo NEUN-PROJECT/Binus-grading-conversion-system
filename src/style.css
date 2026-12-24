@@ -1,0 +1,15 @@
+:root { color-scheme: light; --tinta: #152a4a; --garis: #c5d3e2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f8fb; color: var(--tinta); font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 760px; margin: auto; padding: 24px 16px 64px; }
+h2 { font-size: 1.15rem; border-bottom: 2px solid var(--tinta); margin-top: 32px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 12px 0; }
+label { display: block; }
+label input, label select { display: block; width: 100%; }
+input, select { font: inherit; padding: 8px; border: 1px solid var(--garis); border-radius: 4px; background: white; }
+button { font: inherit; padding: 9px 16px; border: 1px solid var(--tinta); border-radius: 4px; background: var(--tinta); color: white; cursor: pointer; }
+button.kedua { background: white; color: var(--tinta); }
+.geser { overflow-x: auto; margin-top: 16px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid var(--garis); padding: 8px; text-align: left; }
+.error { color: #a1261b; }
