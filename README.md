@@ -1,4 +1,4 @@
-# Rapor IB (hanya frontend)
+# Rapor IB (install dependensi Node.JS)
 
 Butuh Node.js 18+.
 
