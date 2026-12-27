@@ -9,4 +9,4 @@ Nama Principal, skala, dan daftar mata pelajaran ada di src/data.js (petunjuk ad
 Tata letak PDF dan posisi tanda tangan di src/pdf.js, gambar KOP di src/kop.js.
 Data siswa ngga disimpan.
 
-sip
+
