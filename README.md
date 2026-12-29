@@ -1,6 +1,6 @@
 Sistem Konversi (install dependensi Node.JS)
 
-Butuh Node.js 18+.
+Butuh Node.js 18+
 
     npm install
     npm run dev
