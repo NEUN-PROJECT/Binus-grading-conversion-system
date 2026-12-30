@@ -4,7 +4,7 @@
 //   export const NAMA_PRINCIPAL = 'Budi Santoso, M.Pd.'
 // Jika dikosongkan (''), PDF hanya menampilkan titik-titik.
 // =====================================================================
-export const NAMA_PRINCIPAL = 'isi nama Kepala Sekolah disini'
+export const NAMA_PRINCIPAL = 'Aaron John Wise'
 
 export const SKALA = { 7: 98, 6: 90, 5: 85, 4: 75, 3: 70, 2: 60, 1: 50 }
 
