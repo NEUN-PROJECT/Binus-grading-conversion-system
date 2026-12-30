@@ -7,6 +7,4 @@ Butuh Node.js 18+.
 
 Nama Principal, skala, dan daftar mata pelajaran ada di src/data.js (petunjuk ada di dalam file).
 Tata letak PDF dan posisi tanda tangan di src/pdf.js, gambar KOP di src/kop.js.
-Data siswa tidak disimpan.
-
-sip
+tidak ada data siswa yang disimpan.
