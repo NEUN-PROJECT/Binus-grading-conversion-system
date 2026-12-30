@@ -51,7 +51,7 @@ function App() {
 
   return (
     <main>
-      <h1>Sistem Konversi Nilai</h1>
+      <h1>Sistem Konversi Nilai Binus</h1>
       <p className="credit">@2026 Dikembangkan oleh: Anggit Putra Kastari, S.Kom &amp; Sendy Agus Wijaya, S.Kom</p>
       <h2>Data siswa</h2>
       <div className="grid">
