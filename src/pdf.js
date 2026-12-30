@@ -5,17 +5,17 @@ import { KOP } from './kop'
 
 // Posisi tanda tangan (mm dari tepi atas kertas; tinggi A4 = 297).
 // Angka lebih besar = posisi lebih rendah.
-const TTD = { x: 157.5, garis: 273, jabatan: 278 }
+const TTD = { x: 157.5, garis: 252, jabatan: 256 }
 
 const ABU = [217, 217, 217], GELAP = [166, 166, 166]
 const PREDIKAT = [
-  ['91 - 100', 'Konsisten menghasilkan karya berkualitas tinggi dan inovatif.', 'Produces high-quality, frequently innovative work.', 23.7],
-  ['86 - 90', 'Mampu menghasilkan karya berkualitas tinggi dan cukup inovatif.', 'Produces high-quality, occasionally innovative work.', 26.7],
-  ['76 - 85', 'Menghasilkan karya berkualitas tinggi.', 'Produces generally high-quality work.', 15],
-  ['71 - 75', 'Menghasilkan karya berkualitas baik.', 'Produces good-quality work.', 12.5],
-  ['61 - 70', 'Menghasilkan karya berkualitas cukup baik.', 'Produces work of an acceptable quality.', 13.5],
-  ['51 - 60', 'Menghasilkan karya berkualitas cukup.', 'Produces work of limited quality.', 12],
-  ['< 50', 'Masih kurang dapat menghasilkan karya berkualitas.', 'Produces work of very limited quality.', 22.5],
+  ['91 - 100', 'Konsisten menghasilkan karya berkualitas tinggi dan inovatif.', 'Produces high-quality, frequently innovative work.', 16],
+  ['86 - 90', 'Mampu menghasilkan karya berkualitas tinggi dan cukup inovatif.', 'Produces high-quality, occasionally innovative work.', 19],
+  ['76 - 85', 'Menghasilkan karya berkualitas tinggi.', 'Produces generally high-quality work.', 13],
+  ['71 - 75', 'Menghasilkan karya berkualitas baik.', 'Produces good-quality work.', 13],
+  ['61 - 70', 'Menghasilkan karya berkualitas cukup baik.', 'Produces work of an acceptable quality.', 13],
+  ['51 - 60', 'Menghasilkan karya berkualitas cukup.', 'Produces work of limited quality.', 13],
+  ['< 50', 'Masih kurang dapat menghasilkan karya berkualitas.', 'Produces work of very limited quality.', 13],
 ]
 
 // Sel dua bahasa: Indonesia tegak, Inggris miring

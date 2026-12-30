@@ -13,3 +13,4 @@ button.kedua { background: white; color: var(--tinta); }
 table { width: 100%; border-collapse: collapse; background: white; }
 th, td { border: 1px solid var(--garis); padding: 8px; text-align: left; }
 .error { color: #a1261b; }
+.credit { margin: 4px 0 0; font-size: .85rem; color: #5a6f8a; }

@@ -43,6 +43,7 @@ function App() {
   function cetak() {
     if (FIELD.some(([k]) => !siswa[k].trim())) return setPesan('Lengkapi semua data siswa.')
     if (!mapel.length) return setPesan('Pilih minimal satu mata pelajaran.')
+    if (mapel.length > 12) return setPesan('Maksimal 12 mata pelajaran.')
     const belum = mapel.find(m => !sems.some(s => m.nilai[s]))
     if (belum) return setPesan(`Nilai ${belum.id} (${belum.en}) belum diisi.`)
     try { unduhPdf({ siswa, mapel, maksimum }); setPesan('') } catch (e) { setPesan(e.message) }
@@ -51,6 +52,7 @@ function App() {
   return (
     <main>
       <h1>Sistem Konversi Nilai</h1>
+      <p className="credit">@2026 Dikembangkan oleh: Anggit Putra Kastari, S.Kom &amp; Sendy Agus Wijaya, S.Kom</p>
       <h2>Data siswa</h2>
       <div className="grid">
         {FIELD.map(([k, label]) => (
@@ -67,7 +69,7 @@ function App() {
 
       <h2>Mata pelajaran</h2>
       <label>Pilih mata pelajaran
-        <select value="" onChange={e => pilih(tersedia[e.target.value])}>
+        <select value="" onChange={e => pilih(tersedia[e.target.value])} disabled={mapel.length >= 12}>
           <option value="" disabled>Pilih dari daftar</option>
           {tersedia.map((m, i) => <option key={kunci(m)} value={i}>{m.id} ({m.en})</option>)}
         </select>
@@ -87,7 +89,8 @@ function App() {
                       <select aria-label={`${m.en} semester ${s}`} value={m.nilai[s] || ''} onChange={e => ubahNilai(i, s, e.target.value)}>
                         <option value="">-</option>
                         {[7, 6, 5, 4, 3, 2, 1].map(n => <option key={n} value={n}>{n} = {SKALA[n]}</option>)}
-                      </select>
+        </select>
+        {mapel.length >= 12 && <p className="error">Maksimal 12 mata pelajaran.</p>}
                     </td>
                   ))}
                   <td><button className="kedua" onClick={() => setMapel(mapel.filter((_, j) => j !== i))}>Hapus</button></td>
